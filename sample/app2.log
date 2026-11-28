@@ -1,0 +1,6 @@
+2026-03-01 10:05:00,100 INFO Worker started id=a1b2c3d4-1111-2222-3333-444455556666
+2026-03-01 10:20:15,200 WARNING Queue depth high depth=1500
+2026-03-01 10:21:00,300 ERROR Timeout calling inventory service after 5000ms
+2026-03-01 11:10:20,400 ERROR Timeout calling inventory service after 7000ms
+2026-03-01 11:45:30,500 ERROR Payment failed for order_id=1120 reason=card_declined
+2026-03-01 12:00:01,600 INFO Worker finished id=a1b2c3d4-1111-2222-3333-444455556666
