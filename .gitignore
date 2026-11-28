@@ -3,4 +3,7 @@ __pycache__/
 .pytest_cache/
 venv/
 .venv/
-report.*
+.DS_Store
+/report.json
+/report.csv
+/report.txt
