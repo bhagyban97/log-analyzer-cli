@@ -1,6 +1,9 @@
 # log-analyzer-cli
 
+![CI](https://github.com/bhagyban97/log-analyzer-cli/actions/workflows/ci.yml/badge.svg)
+
 A Python command line tool that scans log files, groups similar errors into patterns, and produces a summary report in text, JSON or CSV.
+
 
 ## Problem
 
